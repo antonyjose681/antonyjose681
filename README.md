@@ -4,7 +4,6 @@
 
 ### Embedded AI & Edge AI · IoT & AI Security · Semiconductor (RTL & FPGA) · Embedded Systems
 
-[![Portfolio](https://img.shields.io/badge/Interactive%20Portfolio-antonyjose681.github.io-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white)](https://antonyjose681.github.io)
 [![Email](https://img.shields.io/badge/Email-antonyjose681%40gmail.com-10B981?style=for-the-badge&logo=gmail&logoColor=white)](mailto:antonyjose681@gmail.com)
 [![Location](https://img.shields.io/badge/Location-Kerala%2C%20India-6366F1?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
 
@@ -84,11 +83,3 @@ IoT & AI Security: IoT Security, NIDS / Autonomous IPS, Federated Learning (Flow
 RTL, FPGA & VLSI : Verilog HDL, RTL Design & FSM, FPGA Acceleration, Static Timing Analysis (STA), SDC, Xilinx Vivado, Efinity IDE, GTKWave, LTspice CMOS
 Embedded & Linux : Embedded C, ISO C11, Python, ARM Cortex-M7 (STM32), Embedded Linux, POSIX, CAN Bus, I2C, SPI, UART, UDP/TCP Sockets, CMake, CI
 ```
-
----
-
-<div align="center">
-
-🌐 **Explore the interactive portfolio (23 curated projects):** [**https://antonyjose681.github.io**](https://antonyjose681.github.io)
-
-</div>

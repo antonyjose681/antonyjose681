@@ -2,7 +2,7 @@
 
 # Hi, I'm Antony Jose 👋
 
-### Edge AI & Computer Vision · Federated Learning & AI Security · FPGA, VLSI, Embedded Systems & ISO C11
+### Embedded AI & Edge AI · IoT & AI Security · Semiconductor (RTL & FPGA) · Embedded Systems
 
 [![Portfolio](https://img.shields.io/badge/Interactive%20Portfolio-antonyjose681.github.io-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white)](https://antonyjose681.github.io)
 [![Email](https://img.shields.io/badge/Email-antonyjose681%40gmail.com-10B981?style=for-the-badge&logo=gmail&logoColor=white)](mailto:antonyjose681@gmail.com)
@@ -14,7 +14,7 @@
 
 ### About Me
 
-I am an **M.Tech VLSI & Embedded Systems** graduate from **Govt. Model Engineering College (MEC), Thrikkakara** and a **B.Tech Electronics & Communication Engineering** graduate from **College of Engineering Poonjar**. I engineer deterministic, hardware-close AI and silicon systems — spanning **FPGA/NPU/GPU/MCU Computer Vision**, **physical multi-board Federated Learning & AI Security**, **low-power LTspice CMOS VLSI & Verilog RTL**, **bare-metal STM32H7 & PIC firmware**, and **CI-tested POSIX Linux tools in strict ISO C11**.
+I am an **M.Tech VLSI & Embedded Systems** graduate (**Govt. Model Engineering College, Thrikkakara**) and **B.Tech Electronics & Communication Engineering** graduate (**College of Engineering Poonjar**). I engineer reliable, hardware-close systems across **Embedded AI & Edge Computer Vision**, **IoT & Distributed AI Security**, **Semiconductor RTL, FPGA & Low-Power VLSI**, and **Embedded Firmware & Linux Systems Programming (ISO C11)**.
 
 - **Edge AI & Computer Vision:** Rockchip RK3588 6-TOPS NPU (`YOLOv8n` Modified ONNX -> INT8 RKNN-Toolkit2 + RTSP), Quectel EVB-G5 ARM64 offline biometric authentication (`FaceNet-512` + anti-spoofing, TFLite GPU), STM32H743II TinyML CNN + TF-Luna LiDAR ADAS, Android CameraX + TFLite multi-model detection, and AES-128-CBC / Fernet encrypted biometric pipelines.
 - **Federated Learning & Edge AI Security:** Physical multi-board clusters (`NVIDIA Jetson Orin Nano`, `Vicharak AXON RK3588`, `Raspberry Pi 5`) running `Flower`, `NVIDIA FLARE`, `PyTorch Geometric` GNN-NIDS, Byzantine-resilient `FedSAG`, pure-NumPy 5-protocol IoT NIDS/IPS (`Wi-Fi / BLE / Zigbee / LoRaWAN / Thread`) with `mTLS 1.3`, and zero-edge-overhead `FedUndo` surgical federated unlearning.

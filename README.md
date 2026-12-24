@@ -79,12 +79,10 @@ I am an **M.Tech VLSI & Embedded Systems** graduate (**Govt. Model Engineering C
 ### Core Technical Stack
 
 ```text
-Languages        : C (ISO C11 / Embedded C), Python, Verilog HDL, Kotlin, MicroPython, Shell, HTML/CSS/JS
-Edge AI & Vision : PyTorch, TensorFlow / Keras, TFLite / TFLite Micro, ONNX, RKNN-Toolkit2, YOLOv8, OpenCV, CameraX
-Federated & Sec  : Flower (flwr), NVIDIA FLARE, PyTorch Geometric (GCN), FedAvg/FedProx/FedSAG/FedProto, mTLS 1.3, Fernet AES-128
-VLSI & FPGA EDA  : Efinix Trion T20 (Vicharak Vaaman), Efinity IDE / SDC STA, Icarus Verilog, GTKWave, Xilinx Vivado, LTspice, CMOS/LECTOR
-Edge Hardware    : Rockchip RK3588 (AXON 6-TOPS NPU), NVIDIA Jetson Orin Nano (CUDA), Quectel EVB-G5, RPi 5, STM32H743II, PIC18F/16F
-Bus & Tooling    : CAN Bus (250 kbps), I2C, SPI, UART, RTSP, UDP/IP, Wi-Fi/BLE/Zigbee/LoRaWAN/Thread, GCC, Make, CMake, GitHub Actions CI
+Embedded AI & CV : Computer Vision, Edge AI Deployment, PyTorch, TensorFlow / TFLite / Micro, ONNX, INT8 Quantization, YOLOv8, OpenCV, RKNN, CUDA
+IoT & AI Security: IoT Security, NIDS / Autonomous IPS, Federated Learning (Flower, NVIDIA FLARE), PyTorch Geometric (GNN), mTLS 1.3, AES-128 / HMAC
+RTL, FPGA & VLSI : Verilog HDL, RTL Design & FSM, FPGA Acceleration, Static Timing Analysis (STA), SDC, Xilinx Vivado, Efinity IDE, GTKWave, LTspice CMOS
+Embedded & Linux : Embedded C, ISO C11, Python, ARM Cortex-M7 (STM32), Embedded Linux, POSIX, CAN Bus, I2C, SPI, UART, UDP/TCP Sockets, CMake, CI
 ```
 
 ---
